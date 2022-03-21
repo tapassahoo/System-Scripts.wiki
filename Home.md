@@ -52,20 +52,19 @@ For pkg-config to find python@3.10 you may need to set:
 **PRELIMINARY**
 
 ```
-// Install Xcode Tools:		xcode-select —install
-
-// Install Homebrew:		ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+Install Xcode Tools:		xcode-select —install
+Install Homebrew:		ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
+
 **CASK**
 ```
-//Install Cask			brew install cask
+Install Cask			brew install cask
 List apps:			brew search --casks
 Search apps:			brew search (discord)
 Install:			brew cask install (discord)
 Update:				brew cask upgrade
 Help:				brew cask help
 ```
-
 
 **HTOP**
 ```
@@ -86,6 +85,7 @@ Run:				speedtest-cli
 Download highest-res vid:	youtube-dl -f bestvideo+bestaudio ‘link’
 Help:				youtube-dl --help
 ```
+
 **IMAGEMAGICK**
 ```
 //Install ImageMagick:		brew install imagemagick
