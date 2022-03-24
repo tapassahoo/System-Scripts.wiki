@@ -95,3 +95,17 @@ Add effect (sample):		convert testing.png -charcoal 2 example.png
 Change multiple (sample):	for file in *.png; do convert $file -resize 1920 small-$file; done
 Help:				convert help
 ```
+
+### Usefull MacOS commands 
+
+- [x] How to Enable Single Application Mode in Mac OS X
+
+```
+defaults write com.apple.dock single-app -bool true && killall Dock
+```
+
+- [x] Turn Off Single App Mode on Mac
+
+```
+defaults write com.apple.dock single-app -bool false && killall Dock
+```
