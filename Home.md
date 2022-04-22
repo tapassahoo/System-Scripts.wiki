@@ -114,6 +114,13 @@ brew install tldr
 
 **archey**
 
+**taskwarrior**
+
+Command-line to-do list
+
+```
+brew install task
+```
 
 
 ### Usefull MacOS commands 
