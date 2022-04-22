@@ -96,6 +96,26 @@ Change multiple (sample):	for file in *.png; do convert $file -resize 1920 small
 Help:				convert help
 ```
 
+**ql plugins**
+
+When you select a file on your Mac and hit space, Quick Look will bring up a preview image of the file you want to open. macOS Mojave greatly enhanced this feature, allowing you to even make markups and edits within Quick Look itself.
+
+```
+brew install qlcolorcode qlstephen qlmarkdown quicklook-json webpquicklook suspicious-package quicklookase qlvideo qlImageSize
+```
+
+**tldr**
+
+If all you want to do is get a quick list of the available options for ls or the syntax for find, tldr is a priceless resource. It's like having your very own coding buddy sitting right next to you, translating the man command into friendlier terms.
+
+```
+brew install tldr
+```
+
+**archey**
+
+
+
 ### Usefull MacOS commands 
 
 - [x] How to Enable Single Application Mode in Mac OS X
