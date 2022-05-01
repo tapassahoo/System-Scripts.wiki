@@ -19,6 +19,7 @@ Below lines are kept in any of the file.sh files.
 
 ### Python install
 
+```
 Python has been installed as
   /usr/local/opt/python@3.10/bin/python3
 
@@ -47,6 +48,7 @@ For compilers to find python@3.10 you may need to set:
 
 For pkg-config to find python@3.10 you may need to set:
   export PKG_CONFIG_PATH="/usr/local/opt/python@3.10/lib/pkgconfig"
+```
 
 ###
 **PRELIMINARY**
